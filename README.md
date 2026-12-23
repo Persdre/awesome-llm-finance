@@ -128,6 +128,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 - **FIRE: A Comprehensive Benchmark for Financial Intelligence and Reasoning Evaluation** (arXiv, 2026.02) [[Paper](https://arxiv.org/abs/2602.22273)]
 - **Look-Ahead-Bench: a Standardized Benchmark of Look-ahead Bias in Point-in-Time LLMs for Finance** (arXiv, 2026.01) [[Paper](https://arxiv.org/abs/2601.13770)] [[Code](https://github.com/benstaf/lookaheadbench)]
 - **Can LLM-based Financial Investing Strategies Outperform the Market in Long Run?** (KDD Datasets & Benchmarks, 2026) [[Paper](https://arxiv.org/abs/2505.07078)] [[Code](https://github.com/waylonli/FINSABER)]
+- **LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard** (arXiv, 2025.04) [[Paper](https://arxiv.org/abs/2504.13125)]
 
 ## 8. Related Lists
 
