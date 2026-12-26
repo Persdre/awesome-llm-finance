@@ -120,7 +120,8 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 - 🔥 **Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents** (arXiv, 2026.10) [[Paper](https://arxiv.org/abs/2610.04040)]
 - 🔥 **FactorBench: A Portfolio-Aware Benchmark for Automated Factor Mining** (arXiv, 2026.10) [[Paper](https://arxiv.org/abs/2610.06947)] [[Code](https://github.com/ZhuoHan1998/FactorBench-Release)]
 - 🔥 **RiskReason: A Benchmark for Verifiable Financial Risk Reasoning** (Workshop on LLMs and Generative AI for Finance, 2026.10) [[Paper](https://arxiv.org/abs/2611.01236)]
-- 🔥 **Agentic Empirical Asset Pricing: Methodological Foundations** (arXiv, 2026.09) [[Paper](https://arxiv.org/abs/2609.00731)]
+- 🔥 **Agentic Empirical Asset P
+- ricing: Methodological Foundations** (arXiv, 2026.09) [[Paper](https://arxiv.org/abs/2609.00731)]
 - **V-FiLLM: Verified Financial LLM Reasoning Benchmark** (arXiv, 2026.08) [[Paper](https://arxiv.org/abs/2608.11047)]
 - **What survives honest evaluation? Leakage-safe, search-aware assessment of LLM-driven trading strategy discovery** (arXiv, 2026.08) [[Paper](https://arxiv.org/abs/2608.27734)]
 - **From Knowing to Doing: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets** (arXiv, 2026.05) [[Paper](https://arxiv.org/abs/2605.28359)] [[Code](https://github.com/MaYiding/OracleProto)]
@@ -129,6 +130,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 - **Look-Ahead-Bench: a Standardized Benchmark of Look-ahead Bias in Point-in-Time LLMs for Finance** (arXiv, 2026.01) [[Paper](https://arxiv.org/abs/2601.13770)] [[Code](https://github.com/benstaf/lookaheadbench)]
 - **Can LLM-based Financial Investing Strategies Outperform the Market in Long Run?** (KDD Datasets & Benchmarks, 2026) [[Paper](https://arxiv.org/abs/2505.07078)] [[Code](https://github.com/waylonli/FINSABER)]
 - **LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard** (arXiv, 2025.04) [[Paper](https://arxiv.org/abs/2504.13125)]
+- **FinAudit-Benchmark: Deterministic SEC EDGAR Benchmark for Silent Failure Rate and Selective Abstention** (Zenodo, 2026.12) [[Paper](https://finaudit.roberttolan.com/paper/finaudit.pdf)] [[Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)] [[Code](https://github.com/robertmtolan/FinAudit-Benchmark)] [[Leaderboard](https://finaudit.roberttolan.com)]
 
 ## 8. Related Lists
 
